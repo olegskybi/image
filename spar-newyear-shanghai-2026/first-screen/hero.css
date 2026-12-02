@@ -1,0 +1,49 @@
+@font-face{font-family:NY27Spar;src:url("assets/spar-bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:NY27Spar;src:url("assets/spar-normal.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+#ny27-hero{position:relative;isolation:isolate;overflow:hidden;width:100%;background:#d4e7ff;color:#003cbe;font-family:NY27Spar,Arial,sans-serif;container-type:inline-size}
+#ny27-hero,#ny27-hero *{box-sizing:border-box}
+#ny27-hero .ny27-layout{position:relative;height:29.739583cqw;min-height:0}
+#ny27-hero .ny27-art{position:absolute;inset:0;container-type:inline-size;pointer-events:none}
+#ny27-hero .ny27-panorama{position:absolute;max-width:none;width:118.749219cqw;height:39.583073cqw;left:-4.120313cqw;top:-1.353125cqw;object-fit:cover}
+#ny27-hero .ny27-cat{position:absolute;max-width:none;width:51.277917cqw;height:38.458438cqw;left:36.234375cqw;top:-.426042cqw;object-fit:cover}
+#ny27-hero .ny27-ticket{position:absolute;left:46.984375cqw;top:4.895313cqw;width:6.376875cqw;height:3.195521cqw;display:flex;align-items:center;justify-content:center;color:#1e2f6b;font:700 1.391979cqw/1.2 NY27Spar,Arial,sans-serif;letter-spacing:.04176cqw;transform:rotate(-15.92deg)}
+#ny27-hero .ny27-light{position:absolute;left:-11.273cqw;top:-25.49cqw;width:59.932cqw;height:53.3696cqw;transform:rotate(-42.48deg);background:linear-gradient(#e4eeff,rgba(228,238,255,0));mix-blend-mode:overlay;pointer-events:none}
+#ny27-hero .ny27-wave{position:absolute;z-index:1;left:-1.068229cqw;top:25.079167cqw;width:102.1875cqw;height:6.145833cqw;background:url("assets/282e0.svg") center/100% 100% no-repeat;pointer-events:none}
+#ny27-hero .ny27-copy{position:relative;z-index:2;margin-left:18.767708cqw;padding-top:2.916667cqw;width:32.34375cqw}
+#ny27-hero .ny27-dates{margin:0 0 .416667cqw;font:400 1.666667cqw/2.03125cqw NY27Spar,Arial,sans-serif;white-space:nowrap}
+#ny27-hero .ny27-title{margin:0;padding:0;font:700 2.864583cqw/3.38125cqw NY27Spar,Arial,sans-serif;color:#003cbe;letter-spacing:0;text-transform:uppercase}
+#ny27-hero .ny27-title span{display:block;white-space:nowrap}
+#ny27-hero .ny27-cta{display:flex;align-items:center;justify-content:center;width:21.920417cqw;min-height:44px;height:3.81224cqw;margin-top:.833333cqw;padding:0 16px;border-radius:60px;background:#ed182c;color:#fff!important;text-decoration:none!important;font:700 1.588438cqw/1.55 NY27Spar,Arial,sans-serif;white-space:nowrap;transition:background-color .18s ease}
+#ny27-hero .ny27-cta:hover{background:#d71024}
+#ny27-hero .ny27-cta:focus-visible,#ny27-hero summary:focus-visible{outline:3px solid #003cbe;outline-offset:4px}
+#ny27-hero .ny27-ad{position:absolute;z-index:3;left:69.504688cqw;top:26.953125cqw;font:12px/1.4 Arial,sans-serif;color:#151515}
+#ny27-hero .ny27-ad summary{display:flex;gap:9px;align-items:center;justify-content:center;width:106px;min-height:34px;padding:6px 10px;background:#f4f6fb;border-radius:5px;cursor:pointer;list-style:none}
+#ny27-hero .ny27-ad summary::-webkit-details-marker{display:none}
+#ny27-hero .ny27-ad-icon{display:grid;place-items:center;width:17px;height:17px;border:1px solid #414141;border-radius:50%;font-weight:700}
+#ny27-hero .ny27-ad p{position:absolute;right:0;bottom:100%;width:260px;max-width:calc(100vw - 32px);margin:0 0 8px;padding:14px;background:#fff;border-radius:8px;box-shadow:0 4px 20px #003cbe20;overflow-wrap:anywhere}
+@media(min-width:768px) and (max-width:1100px){
+#ny27-hero .ny27-layout{height:400px}
+#ny27-hero .ny27-art{width:1400px;height:416.354px;left:calc(50% - 700px);top:auto;bottom:0}
+#ny27-hero .ny27-wave{top:auto;bottom:-14px;left:-1%;width:102%;height:65px}
+#ny27-hero .ny27-copy{margin-left:32px;padding-top:44px;width:45%}
+#ny27-hero .ny27-dates{font-size:18px;line-height:26px;margin-bottom:8px}
+#ny27-hero .ny27-title{font-size:36px;line-height:1.18}
+#ny27-hero .ny27-cta{width:290px;height:54px;font-size:21px;margin-top:20px}
+#ny27-hero .ny27-ad{top:auto;bottom:12px;left:auto;right:32px}
+}
+@media(max-width:767px){
+#ny27-hero .ny27-layout{height:610px}
+#ny27-hero .ny27-art{top:auto;bottom:0;left:calc(50% - 720px);width:1200px;height:356.875px}
+#ny27-hero .ny27-light{display:none}
+#ny27-hero .ny27-panorama{mask-image:linear-gradient(transparent,#000 65px)}
+#ny27-hero .ny27-layout::after{content:"";position:absolute;z-index:1;bottom:0;left:0;right:0;height:10px;background:#0160b8}
+#ny27-hero .ny27-wave{top:auto;bottom:-1px;left:-50%;width:200%;height:50px}
+#ny27-hero .ny27-copy{margin:0 auto;padding:28px 16px 0;width:100%;max-width:520px;text-align:center}
+#ny27-hero .ny27-dates{font-size:18px;line-height:26px;margin-bottom:10px}
+#ny27-hero .ny27-title{font-size:clamp(32px,8.8vw,44px);line-height:1.12}
+#ny27-hero .ny27-cta{width:min(100%,340px);height:56px;min-height:56px;margin:20px auto 0;font-size:23px}
+#ny27-hero .ny27-ad{top:auto;bottom:8px;left:auto;right:16px}
+#ny27-hero .ny27-ad summary{min-height:34px}
+}
+@media(max-width:359px){#ny27-hero .ny27-dates{font-size:16px}#ny27-hero .ny27-cta{font-size:21px}}
+@media(prefers-reduced-motion:reduce){#ny27-hero .ny27-cta{transition:none}}
