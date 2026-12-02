@@ -78,6 +78,27 @@
 #ny27-products .nc-order{top:484px}
 #ny27-products .nc-body{height:610px}
 }
+
+/* Full-size marketing cards: 3 desktop, 2 tablet, 1 mobile. */
+#ny27-products .nc-body{--nc-card-width:min(360px,calc((100cqw - 192px)/3));--nc-gap:24px;--nc-window-width:calc(var(--nc-card-width)*3 + var(--nc-gap)*2);height:auto;padding-top:32px}
+#ny27-products .nc-window{position:relative;top:auto;left:auto;width:var(--nc-window-width);margin:0 auto;border-radius:24px}
+#ny27-products .nc-track{gap:var(--nc-gap)}
+#ny27-products .nc-card{flex-basis:var(--nc-card-width);width:var(--nc-card-width);height:auto;aspect-ratio:640/752}
+#ny27-products .nc-arrow{top:50%;transform:translateY(-50%);width:48px;height:48px}
+#ny27-products .nc-prev{right:calc(50% + var(--nc-window-width)/2 + 16px)}
+#ny27-products .nc-next{left:calc(50% + var(--nc-window-width)/2 + 16px)}
+#ny27-products .nc-order{position:relative;top:auto;left:auto;transform:none;justify-content:center;margin:40px auto 0}
+@media(max-width:1119px){
+#ny27-products .nc-body{--nc-card-width:min(360px,calc((100cqw - 168px)/2));--nc-window-width:calc(var(--nc-card-width)*2 + var(--nc-gap))}
+}
+@media(max-width:759px){
+#ny27-products .nc-body{--nc-card-width:min(400px,calc(100cqw - 32px));--nc-gap:16px;--nc-window-width:var(--nc-card-width);padding-top:16px}
+#ny27-products .nc-carousel{padding-bottom:64px}
+#ny27-products .nc-arrow{top:auto;bottom:0;transform:none}
+#ny27-products .nc-prev{right:calc(50% + 8px)}
+#ny27-products .nc-next{left:calc(50% + 8px)}
+#ny27-products .nc-order{margin-top:32px}
+}
 </style>
 <section id="ny27-products" aria-labelledby="ny27-products-title">
  <header class="nc-heading"><h2 id="ny27-products-title">Товары-участники</h2></header>
