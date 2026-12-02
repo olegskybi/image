@@ -1,0 +1,128 @@
+<style>
+@font-face{font-family:NY27Winners;src:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/winners/assets/spar-bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:NY27Winners;src:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/winners/assets/spar-normal.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+#ny27-winners{--nw-unit:calc(100cqw / 1920);position:relative;isolation:isolate;container-type:inline-size;overflow:hidden;width:100%;padding-top:calc(var(--nw-unit)*100);background:#0f7ed9;color:#fff;font-family:NY27Winners,Arial,sans-serif}
+#ny27-winners,#ny27-winners *{box-sizing:border-box}
+#ny27-winners::before{content:"";position:absolute;top:0;left:0;width:100%;height:calc(var(--nw-unit)*66.305);background:#0160b8}
+#ny27-winners .nw-wave{position:absolute;z-index:0;left:calc(var(--nw-unit)*-1.261);top:calc(var(--nw-unit)*-18.305);transform:scaleY(-1);width:calc(var(--nw-unit)*1922.521);height:calc(var(--nw-unit)*118.305);background:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/winners/assets/daf17.svg") center/100% 100% no-repeat}
+#ny27-winners .nw-heading{height:calc(var(--nw-unit)*64.076);position:relative;z-index:1;text-align:center;background:#0f7ed9}
+#ny27-winners h2{margin:0;padding:0;color:#fff;font:700 calc(var(--nw-unit)*48)/calc(var(--nw-unit)*58) NY27Winners,Arial,sans-serif;letter-spacing:calc(var(--nw-unit)*1)}
+#ny27-winners .nw-body{position:relative;background:#0f7ed9;min-height:calc(var(--nw-unit)*444);padding:calc(var(--nw-unit)*39) 0 calc(var(--nw-unit)*82)}
+#ny27-winners .nw-city{position:absolute;pointer-events:none;overflow:hidden;transform:scaleX(-1)}
+#ny27-winners .nw-city::before{content:"";position:absolute;background-position:center;background-size:100% 100%;background-repeat:no-repeat}
+#ny27-winners .nw-city-left{left:calc(var(--nw-unit)*-155);top:calc(var(--nw-unit)*48.45);width:calc(var(--nw-unit)*786);height:calc(var(--nw-unit)*414)}
+#ny27-winners .nw-city-left::before{left:-18.34%;top:-.24%;width:172.27%;height:100.51%;background-image:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/winners/assets/7a5af.svg")}
+#ny27-winners .nw-city-right{left:calc(var(--nw-unit)*1219.48);top:calc(var(--nw-unit)*92.2);width:calc(var(--nw-unit)*1263);height:calc(var(--nw-unit)*414)}
+#ny27-winners .nw-city-right::before{left:-11.44%;top:-.22%;width:107.21%;height:100.51%;background-image:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/winners/assets/805ac.svg")}
+#ny27-winners .nw-content{position:relative;z-index:1;width:calc(var(--nw-unit)*1120);margin:0 auto}
+#ny27-winners .nw-search{display:block;width:calc(var(--nw-unit)*400);height:calc(var(--nw-unit)*60);margin:0 auto;border:0;border-radius:calc(var(--nw-unit)*20);padding:0 calc(var(--nw-unit)*28);box-shadow:0 2px 8px #0000000d;background:#fff;color:#333;font:400 max(14px,calc(var(--nw-unit)*16))/1.2 NY27Winners,Arial,sans-serif;appearance:none}
+#ny27-winners .nw-search::placeholder{color:#999;opacity:.8}
+#ny27-winners .nw-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:calc(var(--nw-unit)*12);margin-top:calc(var(--nw-unit)*24)}
+#ny27-winners .nw-tab{display:flex;align-items:center;justify-content:center;flex:none;height:calc(var(--nw-unit)*37);padding:0 calc(var(--nw-unit)*20);border:1px solid #fff;border-radius:30px;background:transparent;color:#fff;font:700 max(11px,calc(var(--nw-unit)*13))/1 Arial,sans-serif;cursor:pointer;white-space:nowrap}
+#ny27-winners .nw-tab:last-child{font-weight:400}
+#ny27-winners .nw-tab[aria-pressed="true"]{background:#ec172b;border-color:#ec172b}
+#ny27-winners .nw-tab:hover{background:#ffffff20}
+#ny27-winners .nw-tab[aria-pressed="true"]:hover{background:#d71024}
+#ny27-winners :is(button,input):focus-visible{outline:3px solid #fff;outline-offset:4px}
+#ny27-winners .nw-search:focus-visible{outline-color:#004483}
+#ny27-winners .nw-table-wrap{margin-top:calc(var(--nw-unit)*40);max-height:520px;overflow:auto;border-radius:calc(var(--nw-unit)*30);background:#fff;box-shadow:0 2px 8px #0000000d;scrollbar-width:thin}
+#ny27-winners table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;color:#333;text-align:left}
+#ny27-winners th{position:sticky;top:0;z-index:1;background:#004483;color:#fff;height:calc(var(--nw-unit)*64);padding:12px calc(var(--nw-unit)*16);font:700 max(10px,calc(var(--nw-unit)*12))/1.25 NY27Winners,Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}
+#ny27-winners th:nth-child(1){width:22%;text-align:center}
+#ny27-winners th:nth-child(2){width:48%}
+#ny27-winners th:nth-child(3){width:30%}
+#ny27-winners td{padding:18px 16px;border-bottom:1px solid #edf1f5;font:400 16px/1.4 NY27Winners,Arial,sans-serif;overflow-wrap:anywhere;vertical-align:top}
+#ny27-winners td:first-child{text-align:center}
+#ny27-winners tr:last-child td{border-bottom:0}
+#ny27-winners td.nw-message{height:calc(var(--nw-unit)*98);padding:24px 20px;color:#461801;text-align:center;vertical-align:middle;font-size:max(14px,calc(var(--nw-unit)*16))}
+#ny27-winners .nw-retry{display:block;min-height:44px;margin:12px auto 0;border:0;border-radius:24px;padding:10px 20px;background:#ec172b;color:#fff;font:700 14px Arial,sans-serif;cursor:pointer}
+#ny27-winners .nw-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1199px){
+#ny27-winners{--nw-unit:1px;padding-top:64px}
+#ny27-winners::before{height:24px}
+#ny27-winners .nw-wave{left:-1%;top:-16px;width:102%;height:80px}
+#ny27-winners .nw-heading{height:auto;padding:0 16px}
+#ny27-winners h2{font-size:36px;line-height:44px;letter-spacing:.5px}
+#ny27-winners .nw-body{padding:32px 24px 64px;min-height:410px}
+#ny27-winners .nw-content{width:100%;max-width:1120px}
+#ny27-winners .nw-search{width:400px;max-width:100%;height:56px;font-size:16px}
+#ny27-winners .nw-tabs{gap:10px;margin-top:24px}
+#ny27-winners .nw-tab{height:44px;font-size:13px;padding:0 17px}
+#ny27-winners .nw-table-wrap{margin-top:32px;border-radius:24px}
+#ny27-winners th{height:56px;font-size:12px}
+#ny27-winners .nw-city-left{left:-250px;top:auto;bottom:0}
+#ny27-winners .nw-city-right{left:auto;right:-550px;top:auto;bottom:-40px}
+}
+@media(max-width:639px){
+#ny27-winners{padding-top:56px}
+#ny27-winners::before{height:16px}
+#ny27-winners .nw-wave{top:-24px;height:80px;width:140%;left:-20%}
+#ny27-winners h2{font-size:clamp(26px,6.6vw,34px);line-height:1.2;letter-spacing:0}
+#ny27-winners .nw-body{padding:24px 16px 48px}
+#ny27-winners .nw-tabs{gap:8px;margin-top:20px}
+#ny27-winners .nw-tab{font-size:12px;padding:0 14px}
+#ny27-winners .nw-search{height:56px;padding:0 18px;border-radius:18px}
+#ny27-winners .nw-table-wrap{margin-top:24px;border-radius:20px}
+#ny27-winners th{font-size:10px;letter-spacing:.35px;padding:12px 8px}
+#ny27-winners th:nth-child(1){width:25%}
+#ny27-winners th:nth-child(2){width:37%}
+#ny27-winners th:nth-child(3){width:38%}
+#ny27-winners td{padding:16px 8px;font-size:14px}
+#ny27-winners td.nw-message{font-size:16px;height:98px}
+#ny27-winners .nw-city-left{width:500px;height:264px;left:-160px}
+#ny27-winners .nw-city-right{width:700px;height:230px;right:-450px}
+}
+</style>
+<section id="ny27-winners" aria-labelledby="ny27-winners-title" data-source="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/winners/winners-data.json">
+ <div class="nw-wave" aria-hidden="true"></div>
+ <header class="nw-heading"><h2 id="ny27-winners-title">Победители розыгрыша</h2></header>
+ <div class="nw-body">
+  <div class="nw-city nw-city-left" aria-hidden="true"></div><div class="nw-city nw-city-right" aria-hidden="true"></div>
+  <div class="nw-content">
+   <label class="nw-sr" for="ny27-winner-search">Поиск по номеру участника</label>
+   <input class="nw-search" id="ny27-winner-search" type="search" placeholder="Поиск по номеру участника" autocomplete="off" maxlength="100">
+   <div class="nw-tabs" role="group" aria-label="Дата розыгрыша"><button type="button" class="nw-tab" data-draw="draw-1" aria-pressed="true">14.12.2026</button><button type="button" class="nw-tab" data-draw="draw-2" aria-pressed="false">21.12.2026</button><button type="button" class="nw-tab" data-draw="draw-3" aria-pressed="false">28.12.2026</button><button type="button" class="nw-tab" data-draw="draw-4" aria-pressed="false">11.01.2027</button><button type="button" class="nw-tab" data-draw="draw-5" aria-pressed="false">11.01.2027</button><button type="button" class="nw-tab" data-draw="draw-6" aria-pressed="false">18.01.2027</button><button type="button" class="nw-tab" data-draw="draw-7" aria-pressed="false">Главные призы</button></div>
+   <div class="nw-table-wrap" role="region" aria-label="Список победителей" tabindex="0">
+    <table><thead><tr><th scope="col">№ участника</th><th scope="col">ФИО</th><th scope="col">Приз</th></tr></thead><tbody><tr><td colspan="3" class="nw-message">Загрузка победителей…</td></tr></tbody></table>
+   </div>
+   <p class="nw-sr nw-status" role="status" aria-live="polite"></p>
+   <noscript>Для загрузки списка победителей включите JavaScript.</noscript>
+  </div>
+ </div>
+</section>
+<script>
+(()=>{
+ const root=document.getElementById('ny27-winners');if(!root||root.dataset.ready)return;root.dataset.ready='true';
+ const search=root.querySelector('.nw-search'),tabs=root.querySelector('.nw-tabs'),body=root.querySelector('tbody'),status=root.querySelector('.nw-status');
+ let data=null,selected='draw-1',loading=false;
+ function message(text,retry=false){const row=document.createElement('tr'),cell=document.createElement('td');cell.colSpan=3;cell.className='nw-message';cell.textContent=text;if(retry){const button=document.createElement('button');button.type='button';button.className='nw-retry';button.textContent='Повторить';button.addEventListener('click',load);cell.append(button);}row.append(cell);body.replaceChildren(row);status.textContent=text;}
+ function render(){
+  if(!data||loading)return;
+  const query=search.value.trim().toLocaleLowerCase('ru');
+  const drawRows=data.winners.filter(w=>w.drawId===selected);
+  const rows=drawRows.filter(w=>w.participantId.toLocaleLowerCase('ru').includes(query));
+  tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.draw===selected)));
+  if(!rows.length){message(query?'По вашему запросу ничего не найдено':'Победителей пока нет');return;}
+  const fragment=document.createDocumentFragment();
+  rows.forEach(w=>{const row=document.createElement('tr');[w.participantId,w.name,w.prize].forEach(value=>{const cell=document.createElement('td');cell.textContent=value;row.append(cell);});fragment.append(row);});
+  body.replaceChildren(fragment);status.textContent=`Найдено победителей: ${rows.length}`;
+ }
+ function validate(value){
+  if(!value||value.version!==1||!Array.isArray(value.draws)||!value.draws.length||!Array.isArray(value.winners))throw new Error('Invalid data');
+  const ids=new Set();for(const d of value.draws){if(!d||typeof d.id!=='string'||!d.id||typeof d.label!=='string'||!d.label||ids.has(d.id))throw new Error('Invalid draw');ids.add(d.id);}
+  for(const w of value.winners){if(!w||!ids.has(w.drawId)||!['participantId','name','prize'].every(k=>typeof w[k]==='string'&&w[k].trim()))throw new Error('Invalid winner');}
+  return value;
+ }
+ async function load(){
+  if(loading)return;loading=true;root.setAttribute('aria-busy','true');message('Загрузка победителей…');
+  const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),15000);
+  try{const response=await fetch(root.dataset.source,{cache:'no-store',signal:controller.signal});if(!response.ok)throw new Error('Load failed');data=validate(await response.json());if(!data.draws.some(d=>d.id===selected))selected=data.draws[0].id;
+   const fragment=document.createDocumentFragment();data.draws.forEach(d=>{const b=document.createElement('button');b.type='button';b.className='nw-tab';b.dataset.draw=d.id;b.textContent=d.label;b.setAttribute('aria-pressed',String(d.id===selected));fragment.append(b);});tabs.replaceChildren(fragment);loading=false;render();
+  }catch{data=null;message('Не удалось загрузить победителей. Попробуйте ещё раз.',true);}
+  finally{clearTimeout(timeout);loading=false;root.setAttribute('aria-busy','false');}
+ }
+ tabs.addEventListener('click',e=>{const b=e.target.closest('button[data-draw]');if(!b||!tabs.contains(b))return;selected=b.dataset.draw;render();});
+ search.addEventListener('input',render);
+ load();
+})();
+</script>
