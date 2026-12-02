@@ -1,0 +1,27 @@
+@font-face{font-family:NY27Footer;src:url("assets/rotondac.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+#ny27-footer{--nf-unit:calc(100vw / 1920);position:relative;isolation:isolate;width:100%;min-height:calc(var(--nf-unit)*333);padding:calc(var(--nf-unit)*24) 0 calc(var(--nf-unit)*32);background:#0160b8;color:#fff;font-family:NY27Footer,Arial,sans-serif}
+#ny27-footer,#ny27-footer *{box-sizing:border-box}
+#ny27-footer .nf-legal{position:relative;z-index:1;width:calc(var(--nf-unit)*960);margin:0 auto;text-align:center;font:400 calc(var(--nf-unit)*11)/1.3 NY27Footer,Arial,sans-serif;overflow-wrap:anywhere}
+#ny27-footer p{margin:0;padding:0;color:#fff;font:inherit}
+#ny27-footer p+p{margin-top:calc(var(--nf-unit)*14.3)}
+#ny27-footer .nf-first-line{display:grid;grid-template-columns:110.172fr 158.119fr 688.134fr;width:99.628%;margin:0 auto}
+#ny27-footer .nf-art{position:absolute;z-index:0;top:calc(var(--nf-unit)*-44);bottom:0;left:0;right:0;overflow:hidden;pointer-events:none}
+#ny27-footer .nf-art img{position:absolute;top:0;left:calc(var(--nf-unit)*42.514);display:block;width:calc(var(--nf-unit)*479.086);height:calc(var(--nf-unit)*452.718);max-width:none;object-fit:cover}
+#ny27-footer a{color:inherit!important;text-decoration:underline;text-underline-offset:2px}
+#ny27-footer a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@media(max-width:1199px){
+#ny27-footer{--nf-unit:1px;min-height:400px;padding:32px 32px 40px}
+#ny27-footer .nf-legal{width:72%;margin:0 0 0 auto;font-size:13px;line-height:1.5;text-align:left}
+#ny27-footer .nf-break{display:none}
+#ny27-footer p+p{margin-top:16px}
+#ny27-footer .nf-first-line{display:inline;width:auto;margin:0}
+#ny27-footer .nf-campaign:empty{display:inline-block;width:80px}
+#ny27-footer .nf-art{top:0}
+#ny27-footer .nf-art img{top:auto;bottom:-24px;left:-16px;width:28%;height:auto;aspect-ratio:479.086/452.718}
+}
+@media(max-width:639px){
+#ny27-footer{display:flex;flex-direction:column;min-height:0;padding:24px 20px 0;overflow:hidden}
+#ny27-footer .nf-legal{width:100%;margin:0;font-size:13px;line-height:1.55}
+#ny27-footer .nf-art{position:relative;order:2;inset:auto;flex:none;width:100%;height:260px;margin:24px auto 0;overflow:hidden}
+#ny27-footer .nf-art img{top:0;bottom:auto;left:50%;transform:translateX(-50%);width:300px;height:auto;aspect-ratio:479.086/452.718}
+}
