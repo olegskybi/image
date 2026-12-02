@@ -1,0 +1,43 @@
+<style>
+@font-face{font-family:NY27Contact;src:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/contact/assets/spar-bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:NY27Contact;src:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/contact/assets/spar-normal.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+#ny27-contact{--nc-unit:calc(100vw / 1920);position:relative;isolation:isolate;width:100%;background:#0160b8;color:#fff;border-radius:calc(var(--nc-unit)*32) calc(var(--nc-unit)*32) 0 0;font-family:NY27Contact,Arial,sans-serif}
+#ny27-contact,#ny27-contact *{box-sizing:border-box}
+#ny27-contact .nc-inner{position:relative;width:calc(var(--nc-unit)*1144);min-height:calc(var(--nc-unit)*379);margin:0 auto;padding-top:calc(var(--nc-unit)*63.09);padding-bottom:calc(var(--nc-unit)*74.715)}
+#ny27-contact .nc-copy{position:relative;z-index:1;width:calc(var(--nc-unit)*680)}
+#ny27-contact .nc-title{margin:0;padding:0;font:700 calc(var(--nc-unit)*44)/1.05 NY27Contact,Arial,sans-serif;text-transform:uppercase;color:#fff;letter-spacing:0}
+#ny27-contact .nc-description{margin:calc(var(--nc-unit)*12.6) 0 calc(var(--nc-unit)*28);padding:0;font:400 calc(var(--nc-unit)*28)/1.25 NY27Contact,Arial,sans-serif;color:#fff}
+#ny27-contact .nc-button{display:flex;align-items:center;justify-content:center;width:calc(var(--nc-unit)*420.872);min-height:max(48px,calc(var(--nc-unit)*73.195));padding:8px 20px;border:0;border-radius:calc(var(--nc-unit)*59.776);background:#ec172b;color:#fff!important;text-decoration:none!important;font:700 calc(var(--nc-unit)*30.498)/1.55 NY27Contact,Arial,sans-serif;text-align:center;cursor:pointer;transition:background .18s ease}
+#ny27-contact .nc-button:hover{background:#d61125}
+#ny27-contact .nc-button:focus-visible{outline:3px solid #fff;outline-offset:5px}
+#ny27-contact .nc-cat{position:absolute;left:calc(var(--nc-unit)*686.339);top:calc(var(--nc-unit)*-26.91);display:block;width:calc(var(--nc-unit)*425.066);height:calc(var(--nc-unit)*390);max-width:none;object-fit:cover;pointer-events:none}
+@media(max-width:1199px){
+#ny27-contact{--nc-unit:1px;border-radius:24px 24px 0 0}
+#ny27-contact .nc-inner{width:100%;min-height:max(350px,calc(36vw * 390 / 425.066 + 24px));padding:48px 32px}
+#ny27-contact .nc-copy{width:60%;max-width:680px}
+#ny27-contact .nc-title{font-size:36px}
+#ny27-contact .nc-description{font-size:22px;margin:16px 0 28px}
+#ny27-contact .nc-button{width:100%;max-width:360px;min-height:60px;font-size:25px}
+#ny27-contact .nc-cat{left:auto;right:16px;top:0;width:36%;height:auto;aspect-ratio:425.066/390}
+}
+@media(max-width:639px){
+#ny27-contact .nc-inner{display:flex;flex-direction:column;align-items:center;gap:24px;padding:36px 20px 24px;min-height:0}
+#ny27-contact .nc-copy{width:100%;text-align:center}
+#ny27-contact .nc-title{font-size:clamp(27px,7vw,36px);line-height:1.1}
+#ny27-contact .nc-description{font-size:20px;line-height:1.35;margin:16px 0 24px}
+#ny27-contact .nc-button{margin:0 auto;min-height:60px;font-size:24px}
+#ny27-contact .nc-cat{position:static;width:min(100%,320px);height:auto;aspect-ratio:425.066/390}
+}
+@media(prefers-reduced-motion:reduce){#ny27-contact .nc-button{transition:none}}
+</style>
+<section id="ny27-contact" aria-labelledby="ny27-contact-title">
+ <div class="nc-inner">
+  <div class="nc-copy">
+   <h2 class="nc-title" id="ny27-contact-title">Не нашел ответа<br>на свой вопрос?</h2>
+   <p class="nc-description">Задай его нам, и мы обязательно ответим!</p>
+   <!-- ССЫЛКА КНОПКИ: укажите ссылку на вашу поддержку или якорь формы Tilda. -->
+   <a class="nc-button" href="#popup:question">Задать вопрос</a>
+  </div>
+  <img class="nc-cat" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/contact/assets/b1585.png" width="425" height="390" alt="" loading="lazy" decoding="async">
+ </div>
+</section>
