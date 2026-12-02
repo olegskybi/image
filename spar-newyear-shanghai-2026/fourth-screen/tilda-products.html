@@ -1,0 +1,129 @@
+<style>
+@font-face{font-family:NY27CatalogSpar;src:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/spar-bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:NY27CatalogHand;src:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/cofo-hand.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+#ny27-products{--nc-unit:calc(100cqw / 1920);position:relative;isolation:isolate;container-type:inline-size;width:100%;padding-top:calc(var(--nc-unit)*100);padding-bottom:calc(var(--nc-unit)*39);overflow:hidden;background:#0160b8;color:#fff;font-family:NY27CatalogSpar,Arial,sans-serif}
+#ny27-products,#ny27-products *{box-sizing:border-box}
+#ny27-products .nc-heading{height:calc(var(--nc-unit)*130);padding-top:calc(var(--nc-unit)*60);text-align:center;position:relative;z-index:1}
+#ny27-products h2{padding:0;margin:0;color:#fff;font:700 calc(var(--nc-unit)*48)/calc(var(--nc-unit)*58) NY27CatalogSpar,Arial,sans-serif;letter-spacing:calc(var(--nc-unit)*1)}
+#ny27-products .nc-body{position:relative;height:calc(var(--nc-unit)*580)}
+#ny27-products .nc-lantern{position:absolute;left:calc(var(--nc-unit)*-94.53);top:calc(var(--nc-unit)*145.48);width:calc(var(--nc-unit)*577.525);height:calc(var(--nc-unit)*385.017);max-width:none;object-fit:cover;pointer-events:none}
+#ny27-products .nc-bird{position:absolute;left:calc(var(--nc-unit)*1449.65);top:calc(var(--nc-unit)*-20.25);width:calc(var(--nc-unit)*536.68);height:calc(var(--nc-unit)*430.712);display:flex;align-items:center;justify-content:center;pointer-events:none}
+#ny27-products .nc-bird img{width:calc(var(--nc-unit)*492.569);height:calc(var(--nc-unit)*369.427);max-width:none;object-fit:cover;transform:rotate(172.48deg) scaleY(-1)}
+#ny27-products .nc-carousel{position:relative;z-index:1}
+#ny27-products .nc-window{position:absolute;top:calc(var(--nc-unit)*74);left:calc(50% - var(--nc-unit)*401);width:calc(var(--nc-unit)*802);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:calc(var(--nc-unit)*20);-webkit-overflow-scrolling:touch}
+#ny27-products .nc-window::-webkit-scrollbar{display:none}
+#ny27-products .nc-track{display:flex;gap:calc(var(--nc-unit)*20);width:max-content;list-style:none;padding:0;margin:0}
+#ny27-products .nc-card{display:flex;flex-direction:column;align-items:center;position:relative;flex:0 0 calc(var(--nc-unit)*254);width:calc(var(--nc-unit)*254);height:calc(var(--nc-unit)*388);padding-bottom:calc(var(--nc-unit)*20);background:#fff;border-radius:calc(var(--nc-unit)*20);overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always}
+#ny27-products .nc-product-image{display:block;flex:none;width:calc(var(--nc-unit)*255);height:calc(var(--nc-unit)*255);max-width:none;object-fit:cover}
+#ny27-products h3{flex:none;align-self:stretch;padding:0 calc(var(--nc-unit)*10);margin:0;color:#555;font:700 calc(var(--nc-unit)*18)/1.2 NY27CatalogSpar,Arial,sans-serif;text-transform:uppercase;letter-spacing:0;overflow-wrap:normal}
+#ny27-products .nc-weight{flex:none;width:calc(var(--nc-unit)*224);margin:auto 0 0;padding:0;color:#727272;font:400 calc(var(--nc-unit)*12)/1.2 NY27CatalogHand,Arial,sans-serif}
+#ny27-products .nc-long{padding-bottom:calc(var(--nc-unit)*7.6)}
+#ny27-products .nc-arrow{position:absolute;top:calc(var(--nc-unit)*246);width:max(44px,calc(var(--nc-unit)*44));height:max(44px,calc(var(--nc-unit)*44));display:grid;place-items:center;border:0;border-radius:50%;padding:0;background:transparent;cursor:pointer}
+#ny27-products .nc-prev{right:calc(50% + var(--nc-unit)*433)}
+#ny27-products .nc-next{left:calc(50% + var(--nc-unit)*433)}
+#ny27-products .nc-arrow span{width:100%;height:100%;display:block;background-position:center;background-size:100% 100%;background-repeat:no-repeat}
+#ny27-products .nc-prev span{background-image:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/c7453.svg")}
+#ny27-products .nc-next span{background-image:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/803df.svg")}
+#ny27-products .nc-arrow:hover{background:#ffffff14}
+#ny27-products .nc-arrow:focus-visible,#ny27-products .nc-window:focus-visible,#ny27-products .nc-catalog:focus-visible{outline:3px solid #fff;outline-offset:4px}
+#ny27-products .nc-order{position:absolute;z-index:1;top:calc(var(--nc-unit)*516);left:calc(var(--nc-unit)*689.89);display:flex;align-items:center;gap:calc(var(--nc-unit)*27.25)}
+#ny27-products .nc-order p{padding:0;margin:0;color:#fff;white-space:nowrap;font:700 calc(var(--nc-unit)*33)/calc(var(--nc-unit)*51) NY27CatalogSpar,Arial,sans-serif}
+#ny27-products .nc-catalog{display:flex;align-items:center;justify-content:center;width:calc(var(--nc-unit)*210.62);min-height:44px;text-decoration:none!important;color:#fff!important;border-radius:50px}
+#ny27-products .nc-catalog span{display:flex;align-items:center;justify-content:center;width:100%;height:calc(var(--nc-unit)*36.63);padding:0 8px;border-radius:50px;background:#ec172b;font:700 calc(var(--nc-unit)*15.262)/1.55 NY27CatalogSpar,Arial,sans-serif;white-space:nowrap}
+#ny27-products .nc-catalog:hover span{background:#d71024}
+#ny27-products .nc-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:1199px){
+#ny27-products{--nc-unit:1px;padding-top:40px;padding-bottom:32px}
+#ny27-products .nc-heading{height:116px;padding:32px 16px 0}
+#ny27-products h2{font-size:36px;line-height:44px;letter-spacing:.5px}
+#ny27-products .nc-body{height:560px}
+#ny27-products .nc-window{top:36px}
+#ny27-products .nc-arrow{top:208px}
+#ny27-products .nc-lantern{width:380px;height:253.333px;left:-245px;top:100px}
+#ny27-products .nc-bird{width:360px;height:290px;left:auto;right:-245px;top:5px}
+#ny27-products .nc-bird img{width:330px;height:247.5px}
+#ny27-products .nc-order{top:476px;left:50%;transform:translateX(-50%);gap:24px}
+#ny27-products .nc-order p{font-size:28px;line-height:44px}
+#ny27-products .nc-catalog{width:211px;height:48px}
+#ny27-products .nc-catalog span{height:44px;font-size:16px}
+}
+@media(max-width:999px){
+#ny27-products .nc-window{width:528px;left:calc(50% - 264px)}
+#ny27-products .nc-prev{right:calc(50% + 280px)}
+#ny27-products .nc-next{left:calc(50% + 280px)}
+}
+@media(max-width:679px){
+#ny27-products{padding-top:32px;padding-bottom:24px}
+#ny27-products .nc-heading{height:106px;padding:24px 16px 0}
+#ny27-products h2{font-size:clamp(28px,7.2vw,36px);line-height:1.2;letter-spacing:0}
+#ny27-products .nc-body{height:590px}
+#ny27-products .nc-window{width:254px;left:calc(50% - 127px);top:16px}
+#ny27-products .nc-arrow{top:188px}
+#ny27-products .nc-prev{right:calc(50% + 135px)}
+#ny27-products .nc-next{left:calc(50% + 135px)}
+#ny27-products .nc-lantern{width:250px;height:166.667px;left:-172px;top:282px}
+#ny27-products .nc-bird{width:250px;height:200px;right:-166px;top:-12px}
+#ny27-products .nc-bird img{width:230px;height:172.5px}
+#ny27-products .nc-order{top:458px;flex-direction:column;gap:12px}
+#ny27-products .nc-order p{font-size:26px;line-height:32px}
+#ny27-products .nc-catalog{width:230px;height:48px}
+#ny27-products .nc-catalog span{height:48px;font-size:18px}
+#ny27-products .nc-weight{font-size:14px;line-height:1.2}
+#ny27-products .nc-long{padding-bottom:5px}
+}
+@media(max-width:359px){
+#ny27-products .nc-arrow{top:418px}
+#ny27-products .nc-prev{right:calc(50% + 12px)}
+#ny27-products .nc-next{left:calc(50% + 12px)}
+#ny27-products .nc-order{top:484px}
+#ny27-products .nc-body{height:610px}
+}
+</style>
+<section id="ny27-products" aria-labelledby="ny27-products-title">
+ <header class="nc-heading"><h2 id="ny27-products-title">Товары-участники</h2></header>
+ <div class="nc-body">
+  <img class="nc-lantern" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/cd3e1.png" alt="" aria-hidden="true" draggable="false">
+  <div class="nc-bird" aria-hidden="true"><img src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/65233.png" alt="" draggable="false"></div>
+  <div class="nc-carousel" role="region" aria-roledescription="карусель" aria-label="Товары-участники акции">
+   <div class="nc-window" tabindex="0" aria-label="Список товаров. Используйте стрелки влево и вправо для просмотра."><ul class="nc-track"><li class="nc-card" aria-label="Товар 1 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/9437e.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Йогурт Греческий Простоквашино 2%</h3><p class="nc-weight">135г</p></li><li class="nc-card" aria-label="Товар 2 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/afc56.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Йогурт Греческий Простоквашино 2%</h3><p class="nc-weight">235г</p></li><li class="nc-card" aria-label="Товар 3 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/49d50.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Кефир Простоквашино 1%</h3><p class="nc-weight">930г</p></li><li class="nc-card" aria-label="Товар 4 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/31c75.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Кефир Простоквашино 2,5%</h3><p class="nc-weight">930г</p></li><li class="nc-card" aria-label="Товар 5 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/e8fef.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Масло Сливочное Простоквашино 82%</h3><p class="nc-weight">180г</p></li><li class="nc-card" aria-label="Товар 6 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/8c901.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Молоко Простоквашино Отборное 3,4-4,5%</h3><p class="nc-weight">930мл</p></li><li class="nc-card" aria-label="Товар 7 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/e194c.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Молоко Простоквашино Пастеризованное 2,5%</h3><p class="nc-weight">930мл</p></li><li class="nc-card" aria-label="Товар 8 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/e86e2.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Молоко Простоквашино Пастеризованное 3,2%</h3><p class="nc-weight">1,4л</p></li><li class="nc-card nc-long" aria-label="Товар 9 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/681cb.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Ряженковый Продукт Простоквашино Топленое Лакомство 6%</h3><p class="nc-weight">150г</p></li><li class="nc-card" aria-label="Товар 10 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/f3a01.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Сметана Простоквашино 15%</h3><p class="nc-weight">180г</p></li><li class="nc-card" aria-label="Товар 11 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/f46d0.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Сметана Простоквашино 20%</h3><p class="nc-weight">180г</p></li><li class="nc-card" aria-label="Товар 12 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/13199.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Сметана Простоквашино Топленая 15%</h3><p class="nc-weight">260г</p></li><li class="nc-card" aria-label="Товар 13 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/df04a.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Творог Простоквашино 2%</h3><p class="nc-weight">200г</p></li><li class="nc-card" aria-label="Товар 14 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/7d7c3.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Творог Простоквашино 9%</h3><p class="nc-weight">200г</p></li><li class="nc-card" aria-label="Товар 15 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/c0e05.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Сметана Простоквашино 10%</h3><p class="nc-weight">300г</p></li><li class="nc-card" aria-label="Товар 16 из 16"><img class="nc-product-image" src="https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/7cdfd.png" alt="" width="255" height="255" decoding="async" draggable="false"><h3>Сметана Простоквашино 25%</h3><p class="nc-weight">300г</p></li></ul></div>
+   <button type="button" class="nc-arrow nc-prev" aria-label="Предыдущие товары"><span aria-hidden="true"></span></button>
+   <button type="button" class="nc-arrow nc-next" aria-label="Следующие товары"><span aria-hidden="true"></span></button>
+   <p class="nc-status nc-sr" aria-live="polite" aria-atomic="true"></p>
+  </div>
+  <div class="nc-order"><p>Оформить заказ</p>
+   <!-- Ссылка из Figma: замените href на каталог товаров этой акции перед запуском. -->
+   <a class="nc-catalog" href="https://myspar.tilda.ws/twix/#rec2269486951" target="_blank" rel="noopener"><span>Весь ассортимент</span></a>
+  </div>
+ </div>
+</section>
+<script>
+(()=>{
+ const root=document.getElementById('ny27-products');
+ if(!root||root.dataset.ready)return;
+ root.dataset.ready='true';
+ const viewport=root.querySelector('.nc-window');
+ const cards=Array.from(root.querySelectorAll('.nc-card'));
+ const previous=root.querySelector('.nc-prev');
+ const next=root.querySelector('.nc-next');
+ const status=root.querySelector('.nc-status');
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+ const step=()=>cards[1].offsetLeft-cards[0].offsetLeft;
+ const visibleCount=()=>Math.max(1,Math.round((viewport.clientWidth+step()-cards[0].offsetWidth)/step()));
+ const maxIndex=()=>Math.max(0,cards.length-visibleCount());
+ const currentIndex=()=>Math.min(maxIndex(),Math.max(0,Math.round(viewport.scrollLeft/step())));
+ function go(index){viewport.scrollTo({left:Math.max(0,Math.min(maxIndex(),index))*step(),behavior:reduced.matches?'auto':'smooth'});}
+ function move(direction){const current=currentIndex();go(direction>0?(current>=maxIndex()?0:current+1):(current<=0?maxIndex():current-1));}
+ function announce(){const first=currentIndex()+1;status.textContent=`Показаны товары ${first}–${Math.min(cards.length,first+visibleCount()-1)} из ${cards.length}`;}
+ previous.addEventListener('click',()=>move(-1));
+ next.addEventListener('click',()=>move(1));
+ viewport.addEventListener('keydown',event=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+  event.preventDefault();
+  if(event.key==='Home')go(0);else if(event.key==='End')go(maxIndex());else move(event.key==='ArrowRight'?1:-1);
+ });
+ let timer;
+ viewport.addEventListener('scroll',()=>{clearTimeout(timer);timer=setTimeout(announce,130);},{passive:true});
+ new ResizeObserver(()=>{viewport.scrollTo({left:currentIndex()*step(),behavior:'instant'});announce();}).observe(viewport);
+ announce();
+})();
+</script>
