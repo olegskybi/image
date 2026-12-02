@@ -1,0 +1,39 @@
+@font-face{font-family:NY27FAQ;src:url("assets/spar-bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:NY27FAQ;src:url("assets/spar-normal.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+#ny27-faq{--nf-unit:calc(100cqw / 1920);position:relative;container-type:inline-size;isolation:isolate;width:100%;padding:calc(var(--nf-unit)*64.076) 0 calc(var(--nf-unit)*67.66);background:#0160b8;color:#fff;font-family:NY27FAQ,Arial,sans-serif}
+#ny27-faq,#ny27-faq *{box-sizing:border-box}
+#ny27-faq h2{margin:0;padding:0;height:calc(var(--nf-unit)*55);font:700 calc(var(--nf-unit)*48)/calc(var(--nf-unit)*58) NY27FAQ,Arial,sans-serif;letter-spacing:calc(var(--nf-unit)*1);color:#fff;text-align:center}
+#ny27-faq .nf-list{width:calc(var(--nf-unit)*1156);margin:calc(var(--nf-unit)*30) auto 0;display:grid;gap:calc(var(--nf-unit)*2)}
+#ny27-faq .nf-item{margin:0;min-width:0;background:#fff;border-radius:calc(var(--nf-unit)*30);color:#212121;overflow:hidden}
+#ny27-faq summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:max(48px,calc(var(--nf-unit)*82.39));padding:calc(var(--nf-unit)*24) calc(var(--nf-unit)*18) calc(var(--nf-unit)*25) calc(var(--nf-unit)*30);list-style:none;cursor:pointer;font:700 calc(var(--nf-unit)*24)/1.35 NY27FAQ,Arial,sans-serif;color:#212121;text-align:left}
+#ny27-faq summary::-webkit-details-marker{display:none}
+#ny27-faq summary::marker{content:""}
+#ny27-faq .nf-question{min-width:0;flex:1;padding-right:calc(var(--nf-unit)*50)}
+#ny27-faq .nf-icon{position:absolute;right:calc(var(--nf-unit)*18);top:50%;transform:translateY(-50%);display:grid;place-items:center;width:calc(var(--nf-unit)*40);height:calc(var(--nf-unit)*40);border-radius:50%;background:#fff}
+#ny27-faq .nf-icon::before{content:"";width:calc(var(--nf-unit)*23);height:calc(var(--nf-unit)*23);background:url("assets/874e9.svg") center/100% 100% no-repeat;transition:transform .18s ease}
+#ny27-faq details[open] .nf-icon::before{transform:rotate(45deg)}
+#ny27-faq summary:focus-visible{outline:3px solid #003cbe;outline-offset:-5px;border-radius:inherit}
+#ny27-faq .nf-answer{padding:0 calc(var(--nf-unit)*30) calc(var(--nf-unit)*28);font:400 max(16px,calc(var(--nf-unit)*20))/1.55 NY27FAQ,Arial,sans-serif;color:#414141;overflow-wrap:anywhere}
+#ny27-faq .nf-answer p{margin:0 0 12px}
+#ny27-faq .nf-answer p:last-child{margin-bottom:0}
+#ny27-faq .nf-answer a{color:#003cbe;text-decoration:underline;text-underline-offset:3px}
+#ny27-faq .nf-answer a:focus-visible{outline:2px solid #003cbe;outline-offset:3px}
+@media(max-width:1199px){
+#ny27-faq{--nf-unit:1px;padding:48px 24px}
+#ny27-faq h2{height:auto;font-size:36px;line-height:44px;letter-spacing:.5px}
+#ny27-faq .nf-list{width:100%;max-width:1156px;margin-top:28px;gap:4px}
+#ny27-faq summary{font-size:22px;min-height:78px;padding:20px 18px 20px 24px;gap:16px}
+#ny27-faq .nf-answer{font-size:18px;padding:0 24px 24px}
+}
+@media(max-width:639px){
+#ny27-faq{padding:40px 16px}
+#ny27-faq h2{font-size:32px;line-height:38px;letter-spacing:0}
+#ny27-faq .nf-list{margin-top:24px;gap:6px}
+#ny27-faq .nf-item{border-radius:22px}
+#ny27-faq summary{font-size:18px;line-height:1.35;min-height:76px;padding:20px 14px 20px 18px;gap:12px}
+#ny27-faq .nf-icon{right:14px;width:28px;height:28px}
+#ny27-faq .nf-question{padding-right:40px}
+#ny27-faq .nf-icon::before{width:21px;height:21px}
+#ny27-faq .nf-answer{font-size:16px;padding:0 18px 22px}
+}
+@media(prefers-reduced-motion:reduce){#ny27-faq .nf-icon::before{transition:none}}
