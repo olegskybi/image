@@ -10,17 +10,17 @@
 #ny27-products .nc-bird{position:absolute;left:calc(var(--nc-unit)*1449.65);top:calc(var(--nc-unit)*-20.25);width:calc(var(--nc-unit)*536.68);height:calc(var(--nc-unit)*430.712);display:flex;align-items:center;justify-content:center;pointer-events:none}
 #ny27-products .nc-bird img{width:calc(var(--nc-unit)*492.569);height:calc(var(--nc-unit)*369.427);max-width:none;object-fit:cover;transform:rotate(172.48deg) scaleY(-1)}
 #ny27-products .nc-carousel{position:relative;z-index:1}
-#ny27-products .nc-window{position:absolute;top:calc(var(--nc-unit)*74);left:calc(50% - var(--nc-unit)*401);width:calc(var(--nc-unit)*802);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:calc(var(--nc-unit)*20);-webkit-overflow-scrolling:touch}
+#ny27-products .nc-window{position:absolute;top:calc(var(--nc-unit)*74);left:calc(50% - var(--nc-unit)*515);width:calc(var(--nc-unit)*1030);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:calc(var(--nc-unit)*20);-webkit-overflow-scrolling:touch}
 #ny27-products .nc-window::-webkit-scrollbar{display:none}
 #ny27-products .nc-track{display:flex;gap:calc(var(--nc-unit)*20);width:max-content;list-style:none;padding:0;margin:0}
-#ny27-products .nc-card{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;flex:0 0 calc(var(--nc-unit)*254);width:calc(var(--nc-unit)*254);height:calc(var(--nc-unit)*388);padding:0;background:transparent;scroll-snap-align:start;scroll-snap-stop:always}
+#ny27-products .nc-card{display:flex;flex-direction:column;align-items:center;position:relative;flex:0 0 calc(var(--nc-unit)*330);width:calc(var(--nc-unit)*330);height:auto;aspect-ratio:640/752;padding:0;background:transparent;border-radius:calc(var(--nc-unit)*20);overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always}
 #ny27-products .nc-product-image{display:block;flex:none;width:100%;height:auto;max-width:100%;object-fit:contain}
 #ny27-products h3{flex:none;align-self:stretch;padding:0 calc(var(--nc-unit)*10);margin:0;color:#555;font:700 calc(var(--nc-unit)*18)/1.2 NY27CatalogSpar,Arial,sans-serif;text-transform:uppercase;letter-spacing:0;overflow-wrap:normal}
 #ny27-products .nc-weight{flex:none;width:calc(var(--nc-unit)*224);margin:auto 0 0;padding:0;color:#727272;font:400 calc(var(--nc-unit)*12)/1.2 NY27CatalogHand,Arial,sans-serif}
 #ny27-products .nc-long{padding-bottom:calc(var(--nc-unit)*7.6)}
 #ny27-products .nc-arrow{position:absolute;top:calc(var(--nc-unit)*246);width:max(44px,calc(var(--nc-unit)*44));height:max(44px,calc(var(--nc-unit)*44));display:grid;place-items:center;border:0;border-radius:50%;padding:0;background:transparent;cursor:pointer}
-#ny27-products .nc-prev{right:calc(50% + var(--nc-unit)*433)}
-#ny27-products .nc-next{left:calc(50% + var(--nc-unit)*433)}
+#ny27-products .nc-prev{right:calc(50% + var(--nc-unit)*547)}
+#ny27-products .nc-next{left:calc(50% + var(--nc-unit)*547)}
 #ny27-products .nc-arrow span{width:100%;height:100%;display:block;background-position:center;background-size:100% 100%;background-repeat:no-repeat}
 #ny27-products .nc-prev span{background-image:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/c7453.svg")}
 #ny27-products .nc-next span{background-image:url("https://raw.githubusercontent.com/olegskybi/image/main/spar-newyear-shanghai-2026/fourth-screen/assets/803df.svg")}
@@ -47,17 +47,17 @@
 #ny27-products .nc-catalog{width:211px;height:48px}
 #ny27-products .nc-catalog span{height:44px;font-size:16px}
 }
-@media(max-width:999px){
-#ny27-products .nc-window{width:528px;left:calc(50% - 264px)}
-#ny27-products .nc-prev{right:calc(50% + 280px)}
-#ny27-products .nc-next{left:calc(50% + 280px)}
+@media(max-width:1199px){
+#ny27-products .nc-window{width:680px;left:calc(50% - 340px)}
+#ny27-products .nc-prev{right:calc(50% + 356px)}
+#ny27-products .nc-next{left:calc(50% + 356px)}
 }
-@media(max-width:679px){
+@media(max-width:799px){
 #ny27-products{padding-top:32px;padding-bottom:24px}
 #ny27-products .nc-heading{height:106px;padding:24px 16px 0}
 #ny27-products h2{font-size:clamp(28px,7.2vw,36px);line-height:1.2;letter-spacing:0}
 #ny27-products .nc-body{height:590px}
-#ny27-products .nc-window{width:254px;left:calc(50% - 127px);top:16px}
+#ny27-products .nc-window{width:min(330px,calc(100% - 32px));left:50%;transform:translateX(-50%);top:16px}
 #ny27-products .nc-arrow{top:188px}
 #ny27-products .nc-prev{right:calc(50% + 135px)}
 #ny27-products .nc-next{left:calc(50% + 135px)}
@@ -79,25 +79,13 @@
 #ny27-products .nc-body{height:610px}
 }
 
-/* Full-size marketing cards: 3 desktop, 2 tablet, 1 mobile. */
-#ny27-products .nc-body{--nc-card-width:min(360px,calc((100cqw - 192px)/3));--nc-gap:24px;--nc-window-width:calc(var(--nc-card-width)*3 + var(--nc-gap)*2);height:auto;padding-top:32px}
-#ny27-products .nc-window{position:relative;top:auto;left:auto;width:var(--nc-window-width);margin:0 auto;border-radius:24px}
-#ny27-products .nc-track{gap:var(--nc-gap)}
-#ny27-products .nc-card{flex-basis:var(--nc-card-width);width:var(--nc-card-width);height:auto;aspect-ratio:640/752}
-#ny27-products .nc-arrow{top:50%;transform:translateY(-50%);width:48px;height:48px}
-#ny27-products .nc-prev{right:calc(50% + var(--nc-window-width)/2 + 16px)}
-#ny27-products .nc-next{left:calc(50% + var(--nc-window-width)/2 + 16px)}
-#ny27-products .nc-order{position:relative;top:auto;left:auto;transform:none;justify-content:center;margin:40px auto 0}
-@media(max-width:1119px){
-#ny27-products .nc-body{--nc-card-width:min(360px,calc((100cqw - 168px)/2));--nc-window-width:calc(var(--nc-card-width)*2 + var(--nc-gap))}
-}
-@media(max-width:759px){
-#ny27-products .nc-body{--nc-card-width:min(400px,calc(100cqw - 32px));--nc-gap:16px;--nc-window-width:var(--nc-card-width);padding-top:16px}
-#ny27-products .nc-carousel{padding-bottom:64px}
-#ny27-products .nc-arrow{top:auto;bottom:0;transform:none}
+@media(max-width:799px){
+#ny27-products .nc-card{flex-basis:min(330px,calc(100cqw - 32px));width:min(330px,calc(100cqw - 32px))}
+#ny27-products .nc-arrow{top:418px}
 #ny27-products .nc-prev{right:calc(50% + 8px)}
 #ny27-products .nc-next{left:calc(50% + 8px)}
-#ny27-products .nc-order{margin-top:32px}
+#ny27-products .nc-order{top:490px}
+#ny27-products .nc-body{height:610px}
 }
 </style>
 <section id="ny27-products" aria-labelledby="ny27-products-title">
